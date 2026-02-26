@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(cmd /c npx tsc --noEmit)",
+      "Bash(echo:*)",
+      "Bash(node:*)"
+    ]
+  }
+}

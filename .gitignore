@@ -1,0 +1,5 @@
+ai-faq-chatbot/node_modules/**
+ai-faq-chatbot/frontend/node_modules/*
+ai-faq-chatbot/backend/node_modules/*
+ai-faq-chatbot/frontend/.env
+ai-faq-chatbot/backend/.env

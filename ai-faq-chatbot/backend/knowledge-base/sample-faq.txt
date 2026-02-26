@@ -1,0 +1,44 @@
+Company Overview
+=================
+We are AcmeCorp, a SaaS company providing project management and team collaboration tools. Our platform helps teams of all sizes plan, track, and deliver work efficiently.
+My name is "Tre"
+
+Getting Started
+===============
+To get started, visit our website and click "Sign Up". You can create a free account using your email address or sign in with Google or Microsoft. After signing up, you will be guided through a short onboarding flow to set up your first workspace and invite team members.
+
+Pricing Plans
+=============
+We offer three pricing tiers:
+
+- Free Plan: Up to 5 users, 3 projects, 1 GB storage. No credit card required.
+- Pro Plan: $12 per user per month (billed annually) or $15 per user per month (billed monthly). Unlimited projects, 50 GB storage, priority support.
+- Enterprise Plan: Custom pricing for 50+ users. Includes SSO, advanced security controls, SLA guarantee, and a dedicated account manager.
+
+All paid plans include a 14-day free trial.
+
+Billing and Payments
+====================
+We accept all major credit cards (Visa, Mastercard, American Express) and PayPal. Invoices are issued at the start of each billing cycle. You can download past invoices from your account settings under Billing. To cancel your subscription, go to Settings > Billing > Cancel Plan. Cancellations take effect at the end of the current billing period.
+
+Data Security
+=============
+All data is encrypted in transit using TLS 1.2+ and at rest using AES-256 encryption. We perform daily automated backups with a 30-day retention period. We are SOC 2 Type II certified and GDPR compliant. You can request a copy of your data at any time from Settings > Privacy > Export Data.
+
+Integrations
+============
+We integrate natively with Slack, GitHub, Jira, Google Drive, Dropbox, and Zapier. You can connect these tools from Settings > Integrations. Our REST API and webhook support allow you to build custom integrations. Full API documentation is available at docs.acmecorp.com/api.
+
+Support
+=======
+Free plan users can access our help center and community forums. Pro and Enterprise plan users receive email support with a 24-hour response time during business hours (Monday–Friday, 9am–6pm EST). Enterprise customers also have access to 24/7 phone support and a dedicated customer success manager.
+
+To contact support, click the "?" icon in the bottom-right corner of the app, or email support@abc.co.in.
+
+Account Management
+==================
+You can update your email address, password, and profile picture from Settings > Profile. If you forget your password, click "Forgot Password" on the login page and we will send a reset link to your registered email address. To delete your account permanently, go to Settings > Account > Delete Account. Deletion is irreversible and removes all your data within 30 days.
+
+Mobile App
+==========
+Our mobile app is available for iOS (iOS 15+) and Android (Android 10+). Download it from the App Store or Google Play Store by searching "AcmeCorp". The mobile app supports offline mode — changes sync automatically when you reconnect.
